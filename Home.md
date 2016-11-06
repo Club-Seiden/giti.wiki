@@ -1,3 +1,3 @@
 Welcome to the giti wiki!
 
-View the [to do page].
+View the [[to do page]].
